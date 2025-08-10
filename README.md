@@ -1,270 +1,191 @@
-<!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
-<a name="readme-top"></a>
-<!--
-*** Thanks for checking out the Best-README-Template. If you have a suggestion
-*** that would make this better, please fork the repo and create a pull request
-*** or simply open an issue with the tag "enhancement".
-*** Don't forget to give the project a star!
-*** Thanks again! Now go create something AMAZING! :D
--->
+# GPT-5 提示工程指南
 
-
-
-<!-- PROJECT SHIELDS -->
-<!--
-*** I'm using markdown "reference style" links for readability.
-*** Reference links are enclosed in brackets [ ] instead of parentheses ( ).
-*** See the bottom of this document for the declaration of the reference variables
-*** for contributors-url, forks-url, etc. This is an optional, concise syntax you may use.
-*** https://www.markdownguide.org/basic-syntax/#reference-style-links
--->
-[![Contributors][contributors-shield]][contributors-url]
-[![Forks][forks-shield]][forks-url]
-[![Stargazers][stars-shield]][stars-url]
-[![Issues][issues-shield]][issues-url]
-[![MIT License][license-shield]][license-url]
-[![LinkedIn][linkedin-shield]][linkedin-url]
-
-
-
-<!-- PROJECT LOGO -->
-<br />
 <div align="center">
-  <a href="https://github.com/othneildrew/Best-README-Template">
-    <img src="images/logo.png" alt="Logo" width="80" height="80">
-  </a>
-
-  <h3 align="center">Best-README-Template</h3>
-
+  <img src="images/logo.png" alt="GPT-5 Prompting Guide" width="120" height="120">
+  
+  <h3 align="center">GPT-5 提示工程指南</h3>
+  
   <p align="center">
-    An awesome README template to jumpstart your projects!
+    全面的 GPT-5 提示工程最佳实践指南
     <br />
-    <a href="https://github.com/othneildrew/Best-README-Template"><strong>Explore the docs »</strong></a>
+    <a href="doc/gpt-5_prompting_guide.md"><strong>查看完整指南 »</strong></a>
     <br />
     <br />
-    <a href="https://github.com/othneildrew/Best-README-Template">View Demo</a>
+    <a href="#特性">特性</a>
     ·
-    <a href="https://github.com/othneildrew/Best-README-Template/issues">Report Bug</a>
+    <a href="#快速开始">快速开始</a>
     ·
-    <a href="https://github.com/othneildrew/Best-README-Template/issues">Request Feature</a>
+    <a href="#使用方法">使用方法</a>
   </p>
 </div>
 
+## 关于项目
 
+本项目提供了一份全面的 GPT-5 提示工程指南，旨在帮助开发者和用户最大化 GPT-5 模型的性能和输出质量。该指南基于 OpenAI 团队在训练模型和将其应用于真实世界任务的宝贵经验。
 
-<!-- TABLE OF CONTENTS -->
-<details>
-  <summary>Table of Contents</summary>
-  <ol>
-    <li>
-      <a href="#about-the-project">About The Project</a>
-      <ul>
-        <li><a href="#built-with">Built With</a></li>
-      </ul>
-    </li>
-    <li>
-      <a href="#getting-started">Getting Started</a>
-      <ul>
-        <li><a href="#prerequisites">Prerequisites</a></li>
-        <li><a href="#installation">Installation</a></li>
-      </ul>
-    </li>
-    <li><a href="#usage">Usage</a></li>
-    <li><a href="#roadmap">Roadmap</a></li>
-    <li><a href="#contributing">Contributing</a></li>
-    <li><a href="#license">License</a></li>
-    <li><a href="#contact">Contact</a></li>
-    <li><a href="#acknowledgments">Acknowledgments</a></li>
-  </ol>
-</details>
+![GPT-5 Prompting Guide Screenshot](images/screenshot.png)
 
+### 为什么选择这个指南？
 
+* **官方最佳实践** - 基于 OpenAI 官方经验和建议
+* **全面覆盖** - 涵盖智能体任务、编程、指令遵循等各个方面
+* **实用性强** - 提供具体的提示词模板和实际案例
+* **持续更新** - 跟随 GPT-5 的发展不断完善
 
-<!-- ABOUT THE PROJECT -->
-## About The Project
+## 特性
 
-[![Product Name Screen Shot][product-screenshot]](https://example.com)
+### 🤖 智能体工作流优化
+- **自主性控制** - 学习如何精确控制 GPT-5 的智能体行为
+- **工具调用前言** - 掌握工具调用的最佳实践
+- **推理强度调节** - 根据任务复杂度优化推理深度
+- **Responses API** - 利用新 API 提升性能和效率
 
-There are many great README templates available on GitHub; however, I didn't find one that really suited my needs so I created this enhanced one. I want to create a README template so amazing that it'll be the last one you ever need -- I think this is it.
+### 💻 编程性能最大化
+- **前端开发** - 针对 React、Next.js、Tailwind CSS 等的优化建议
+- **代码库集成** - 如何让 GPT-5 更好地理解和遵循项目规范
+- **从零到一** - 完整应用程序开发的最佳实践
+- **Cursor 集成经验** - 来自生产环境的实际调优案例
 
-Here's why:
-* Your time should be focused on creating something amazing. A project that solves a problem and helps others
-* You shouldn't be doing the same tasks over and over like creating a README from scratch
-* You should implement DRY principles to the rest of your life :smile:
+### 🎯 指令遵循与控制
+- **可引导性** - 精确控制模型输出的详细程度和风格
+- **最小推理模式** - 针对延迟敏感场景的优化
+- **Markdown 格式化** - 控制输出格式的技巧
+- **元提示技术** - 使用 GPT-5 优化自身的提示词
 
-Of course, no one template will serve all projects since your needs may be different. So I'll be adding more in the near future. You may also suggest changes by forking this repo and creating a pull request or opening an issue. Thanks to all the people have contributed to expanding this template!
+## 快速开始
 
-Use the `BLANK_README.md` to get started.
+### 阅读指南
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-### Built With
-
-This section should list any major frameworks/libraries used to bootstrap your project. Leave any add-ons/plugins for the acknowledgements section. Here are a few examples.
-
-* [![Next][Next.js]][Next-url]
-* [![React][React.js]][React-url]
-* [![Vue][Vue.js]][Vue-url]
-* [![Angular][Angular.io]][Angular-url]
-* [![Svelte][Svelte.dev]][Svelte-url]
-* [![Laravel][Laravel.com]][Laravel-url]
-* [![Bootstrap][Bootstrap.com]][Bootstrap-url]
-* [![JQuery][JQuery.com]][JQuery-url]
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- GETTING STARTED -->
-## Getting Started
-
-This is an example of how you may give instructions on setting up your project locally.
-To get a local copy up and running follow these simple example steps.
-
-### Prerequisites
-
-This is an example of how to list things you need to use the software and how to install them.
-* npm
-  ```sh
-  npm install npm@latest -g
-  ```
-
-### Installation
-
-_Below is an example of how you can instruct your audience on installing and setting up your app. This template doesn't rely on any external dependencies or services._
-
-1. Get a free API Key at [https://example.com](https://example.com)
-2. Clone the repo
-   ```sh
-   git clone https://github.com/your_username_/Project-Name.git
-   ```
-3. Install NPM packages
-   ```sh
-   npm install
-   ```
-4. Enter your API in `config.js`
-   ```js
-   const API_KEY = 'ENTER YOUR API';
+1. 克隆仓库
+   ```bash
+   git clone https://github.com/your-username/gpt-5-prompting.git
+   cd gpt-5-prompting
    ```
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+2. 查看完整指南
+   ```bash
+   # 在浏览器中打开指南
+   open doc/gpt-5_prompting_guide.md
+   ```
 
+### 核心概念速览
 
+#### 控制智能体自主性
 
-<!-- USAGE EXAMPLES -->
-## Usage
+**降低自主性：**
+```
+<context_gathering>
+目标：快速获取足够上下文。并行化发现过程，并在能够行动时立即停止。
 
-Use this space to show useful examples of how a project can be used. Additional screenshots, code examples and demos work well in this space. You may also link to more resources.
+提前停止标准：
+- 你可以明确指出需要更改的具体内容。
+- 最高匹配结果（约70%）收敛于一个领域/路径。
+</context_gathering>
+```
 
-_For more examples, please refer to the [Documentation](https://example.com)_
+**提高自主性：**
+```
+<persistence>
+- 你是一个智能体——请持续工作，直到用户的请求被完全解决。
+- 只有当你确定问题已解决时，才终止你的回合。
+- 当遇到不确定性时，绝不要停止——研究或推断出最合理的方法并继续。
+</persistence>
+```
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+#### 推荐技术栈（前端开发）
 
+- **框架**: Next.js (TypeScript), React, HTML
+- **样式/UI**: Tailwind CSS, shadcn/ui, Radix Themes
+- **图标**: Material Symbols, Heroicons, Lucide
+- **动画**: Motion
+- **字体**: San Serif, Inter, Geist
 
+## 使用方法
 
-<!-- ROADMAP -->
-## Roadmap
+### 基础使用
 
-- [x] Add Changelog
-- [x] Add back to top links
-- [ ] Add Additional Templates w/ Examples
-- [ ] Add "components" document to easily copy & paste sections of the readme
-- [ ] Multi-language Support
-    - [ ] Chinese
-    - [ ] Spanish
+1. **选择合适的推理强度**
+   - 简单任务：`low` 或 `medium`
+   - 复杂多步骤任务：`high`
 
-See the [open issues](https://github.com/othneildrew/Best-README-Template/issues) for a full list of proposed features (and known issues).
+2. **配置工具调用前言**
+   ```
+   <tool_preambles>
+   - 在调用任何工具之前，始终以友好、清晰、简洁的方式重述用户的目标。
+   - 接着，立即概述一个结构化的计划。
+   - 在执行时，简洁并按顺序叙述每个步骤。
+   </tool_preambles>
+   ```
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+3. **使用 Responses API**
+   - 替代 Chat Completions API
+   - 传回先前推理项以节省令牌
+   - 提升性能和降低延迟
 
+### 高级技巧
 
+#### 自我反思提示词
+```
+<self_reflection>
+- 首先，花时间思考并建立一套评估标准。
+- 然后，深入思考构成世界级解决方案的每一个方面。
+- 最后，使用这个标准在内部进行思考和迭代。
+</self_reflection>
+```
 
-<!-- CONTRIBUTING -->
-## Contributing
+#### 代码编辑规则
+```
+<code_editing_rules>
+<guiding_principles>
+- 清晰与复用：每个组件都应是模块化和可复用的。
+- 一致性：遵循一致的设计系统。
+- 简洁性：偏爱小型、专注的组件。
+</guiding_principles>
+</code_editing_rules>
+```
 
-Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+## 文档结构
 
-If you have a suggestion that would make this better, please fork the repo and create a pull request. You can also simply open an issue with the tag "enhancement".
-Don't forget to give the project a star! Thanks again!
+```
+gpt-5-prompting/
+├── README.md                    # 项目介绍（本文件）
+├── doc/
+│   └── gpt-5_prompting_guide.md # 完整的提示工程指南
+├── images/
+│   ├── logo.png                 # 项目 Logo
+│   └── screenshot.png           # 截图示例
+├── LICENSE.txt                  # 许可证
+└── CHANGELOG.md                 # 更新日志
+```
 
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+## 贡献
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+我们欢迎社区贡献！如果您有改进建议：
 
+1. Fork 本项目
+2. 创建您的特性分支 (`git checkout -b feature/AmazingFeature`)
+3. 提交您的更改 (`git commit -m 'Add some AmazingFeature'`)
+4. 推送到分支 (`git push origin feature/AmazingFeature`)
+5. 开启一个 Pull Request
 
+## 许可证
 
-<!-- LICENSE -->
-## License
+本项目基于 MIT 许可证分发。查看 `LICENSE.txt` 了解更多信息。
 
-Distributed under the MIT License. See `LICENSE.txt` for more information.
+## 联系方式
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+项目链接: [https://github.com/your-username/gpt-5-prompting](https://github.com/your-username/gpt-5-prompting)
 
+## 致谢
 
+* [OpenAI](https://openai.com) - 提供 GPT-5 模型和官方指南
+* [Cursor](https://cursor.com) - 分享生产环境集成经验
+* 所有为提示工程发展做出贡献的开发者和研究者
 
-<!-- CONTACT -->
-## Contact
+---
 
-Your Name - [@your_twitter](https://twitter.com/your_username) - email@example.com
-
-Project Link: [https://github.com/your_username/repo_name](https://github.com/your_username/repo_name)
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- ACKNOWLEDGMENTS -->
-## Acknowledgments
-
-Use this space to list resources you find helpful and would like to give credit to. I've included a few of my favorites to kick things off!
-
-* [Choose an Open Source License](https://choosealicense.com)
-* [GitHub Emoji Cheat Sheet](https://www.webpagefx.com/tools/emoji-cheat-sheet)
-* [Malven's Flexbox Cheatsheet](https://flexbox.malven.co/)
-* [Malven's Grid Cheatsheet](https://grid.malven.co/)
-* [Img Shields](https://shields.io)
-* [GitHub Pages](https://pages.github.com)
-* [Font Awesome](https://fontawesome.com)
-* [React Icons](https://react-icons.github.io/react-icons/search)
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- MARKDOWN LINKS & IMAGES -->
-<!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-[contributors-shield]: https://img.shields.io/github/contributors/othneildrew/Best-README-Template.svg?style=for-the-badge
-[contributors-url]: https://github.com/othneildrew/Best-README-Template/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/othneildrew/Best-README-Template.svg?style=for-the-badge
-[forks-url]: https://github.com/othneildrew/Best-README-Template/network/members
-[stars-shield]: https://img.shields.io/github/stars/othneildrew/Best-README-Template.svg?style=for-the-badge
-[stars-url]: https://github.com/othneildrew/Best-README-Template/stargazers
-[issues-shield]: https://img.shields.io/github/issues/othneildrew/Best-README-Template.svg?style=for-the-badge
-[issues-url]: https://github.com/othneildrew/Best-README-Template/issues
-[license-shield]: https://img.shields.io/github/license/othneildrew/Best-README-Template.svg?style=for-the-badge
-[license-url]: https://github.com/othneildrew/Best-README-Template/blob/master/LICENSE.txt
-[linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
-[linkedin-url]: https://linkedin.com/in/othneildrew
-[product-screenshot]: images/screenshot.png
-[Next.js]: https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white
-[Next-url]: https://nextjs.org/
-[React.js]: https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB
-[React-url]: https://reactjs.org/
-[Vue.js]: https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D
-[Vue-url]: https://vuejs.org/
-[Angular.io]: https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white
-[Angular-url]: https://angular.io/
-[Svelte.dev]: https://img.shields.io/badge/Svelte-4A4A55?style=for-the-badge&logo=svelte&logoColor=FF3E00
-[Svelte-url]: https://svelte.dev/
-[Laravel.com]: https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white
-[Laravel-url]: https://laravel.com
-[Bootstrap.com]: https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white
-[Bootstrap-url]: https://getbootstrap.com
-[JQuery.com]: https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white
-[JQuery-url]: https://jquery.com 
+<p align="center">
+  <strong>开始您的 GPT-5 提示工程之旅</strong>
+  <br>
+  <a href="doc/gpt-5_prompting_guide.md">阅读完整指南</a>
+</p>
