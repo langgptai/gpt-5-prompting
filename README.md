@@ -174,7 +174,7 @@ gpt-5-prompting/
 
 ## 联系方式
 
-项目链接: [https://github.com/your-username/gpt-5-prompting](https://github.com/your-username/gpt-5-prompting)
+项目链接: [https://github.com/langgptai/gpt-5-prompting](https://github.com/langgptai/gpt-5-prompting)
 
 ## 致谢
 
